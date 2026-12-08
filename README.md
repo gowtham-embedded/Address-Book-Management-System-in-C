@@ -38,15 +38,14 @@ The application provides features for creating, searching, editing, deleting, so
 ## Application Screenshots
 
 ### Main Menu
-
-
+![Main Menu](screenshots/search-result.png.png)
 
 ### Contact List
-
+![Contact List](screenshots/contact-list.png.png)
 
 
 ### Search Result
-
+![Search Result](screenshots/search-result.png.png)
 
 
 ## Compilation
